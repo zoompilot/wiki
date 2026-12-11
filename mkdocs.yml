@@ -166,6 +166,7 @@ nav:
           - Jetson performance: jetlink/jetson-performance.md
           - Mac performance: jetlink/mac-performance.md
           - Development: jetlink/development.md
+          - Add to a fork: jetlink/porting.md
           - Link protocol: jetlink/link-protocol.md
           - Control protocol: jetlink/control-protocol.md
           - Conformance: jetlink/conformance.md
